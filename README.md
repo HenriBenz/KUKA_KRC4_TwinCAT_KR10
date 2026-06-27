@@ -169,4 +169,4 @@ which served as a working reference project for KRC4 + Beckhoff + EL6695-1001 + 
 - PLC project (`SafetyControl`, GVL, `MAIN`)
 
 > Note: the WorkVisual `.wvs` robot-side project is configured separately on the KRC4 and is
-> not part of this TwinCAT solution. FSoE Safety ID on the robot side = **8504**.
+> part of this TwinCAT solution. FSoE Safety ID on the robot side = **8504**.
